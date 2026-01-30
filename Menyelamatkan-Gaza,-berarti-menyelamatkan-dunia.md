@@ -98,7 +98,7 @@ Arsip mengubah:
 
 ---
 
- # 7) [Anaconda Protocol[(https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL) sebagai Peringatan Dini . *Anaconda Protocol* memetakan:
+ # 7) [Anaconda Protocol](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL) sebagai Peringatan Dini . *Anaconda Protocol* memetakan:
 
 - loop eskalasi
 - titik gagal verifikasi
