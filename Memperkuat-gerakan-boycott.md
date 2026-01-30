@@ -10,10 +10,10 @@
 **Boycott:**
 - Menyasar konsumsi
 - Bergantung pada partisipasi massa
-  Ketika gerakan boycott menjadi lelah dan dilupakan, maka **Anaconda Protocol:** hadir untuk : 
+  Ketika gerakan boycott menjadi lelah dan dilupakan, 
 
-
-- Menyasar **arsitektur keputusan**
+Maka **Anaconda Protocol:** hadir untuk : 
+ - Menyasar **arsitektur keputusan**
 - Tetap relevan walau tanpa massa
 - Mengunci diskusi di level **teknis & struktural**
 
