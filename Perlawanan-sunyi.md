@@ -1,6 +1,6 @@
 ### Perlawanan Sunyi  
 > Tidak semua perlawanan harus terlihat. Tidak semua yang terlihat akan bertahan.  
-> Halaman ini membedah Anaconda Protocol sebagai bentuk perlawanan sunyi, dalam konteks Palestina dan zionis kekerasan berbasis AI.
+> Halaman ini membedah Anaconda Protocol sebagai bentuk perlawanan sunyi, dalam konteks Palestina dan  kekerasan yang dilakukan oleh zionis berbasis  AI dan militer AI.
  
 ---
 
