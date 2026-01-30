@@ -102,7 +102,7 @@ Penjelasan itu:
 ## Kesimpulan Singkat
 > Boycott adalah **teriakan**.  *Anaconda Protocol* adalah **peta mesin**.
  
-> Teriakan bisa meninggalkan jejak. Untuk  Peta akan terbentuk dari jejak, dan digunakan sebagai petunjuk arah
+> Teriakan bisa meninggalkan jejak. Dan  Peta akan terbentuk dari jejak, dan digunakan sebagai petunjuk arah
 
 
 ---
