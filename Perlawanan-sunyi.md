@@ -1,6 +1,6 @@
 ### Perlawanan Sunyi  
 > Tidak semua perlawanan harus terlihat. Tidak semua yang terlihat akan bertahan.  
-> Halaman ini membedah Anaconda Protocol sebagai bentuk perlawanan sunyi, dalam konteks Palestina dan sistem kekerasan berbasis AI.
+> Halaman ini membedah Anaconda Protocol sebagai bentuk perlawanan sunyi, dalam konteks Palestina dan zionis kekerasan berbasis AI.
  
 ---
 
@@ -27,21 +27,21 @@ Perlawanan viral dan perlawanan sunyi, dibutuhkan satu sama lain.
 
 ---
 
-## Cara Kerja Sistem terhadap Keduanya
+## Cara Kerja zionis terhadap Keduanya
 
-### Bagaimana Sistem Menghadapi Perlawanan Viral
+### Bagaimana zionis Menghadapi Perlawanan Viral
 - Didorong algoritma → lalu diturunkan
 - Diserang dengan:
   - shadowban
   - take-down
   - counter-narrative
-- Dianggap “emosional” atau “tidak objektif”
+- Perlawanan viral membuka mata seluruh dunia dan kemanusiaan
 
-> Sistem **terbiasa** menghadapi yang viral.
+> Ketika sistem **terbiasa** menghadapi yang viral, maka perlawanan sunyi adalah serangan mendadak
 
 ---
 
-### Bagaimana Sistem Menghadapi Perlawanan Sunyi
+### Bagaimana Sistem (zionis) Menghadapi Perlawanan Sunyi
 - Sulit disensor tanpa bukti pelanggaran
 - Terindeks mesin pencari
 - Bisa dikutip ulang oleh:
@@ -49,7 +49,7 @@ Perlawanan viral dan perlawanan sunyi, dibutuhkan satu sama lain.
   - jurnalis
   - lembaga HAM
 
-> Sistem **tidak nyaman** dengan yang rapi dan terdokumentasi.
+> Sistem (zionis) **tidak nyaman** dengan yang rapi dan terdokumentasi.
 
 ---
 
@@ -62,7 +62,7 @@ Perlawanan viral dan perlawanan sunyi, dibutuhkan satu sama lain.
 - Tekanan sesaat
 
 **Lemah untuk:**
-- Audit sistem
+- Audit sistem zionis
 - Bukti jangka panjang
 - Akuntabilitas teknis
 
@@ -125,5 +125,5 @@ Palestina butuh **keduanya**.
 > Ada yang berteriak agar dunia mendengar.  
 > Ada yang mencatat agar dunia tidak lupa.
 >
-> Keduanya berjuang, untuk PALESTINA.
+> Keduanya berjuang, untuk KEMERDEKAAN PALESTINA.
  
