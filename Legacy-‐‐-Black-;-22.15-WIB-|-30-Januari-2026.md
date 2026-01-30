@@ -115,13 +115,114 @@ Namun ia memastikan:
 > tapi untuk **mencegah kebohongan hidup selamanya**.
 
 ---
+# Jika Tak Ada Saksi Hari Ini,  
+## Biarlah Sejarah yang Bersaksi
+
+> Tidak semua kebenaran disambut saat ia diucapkan.  
+> Tidak semua kejahatan diakui saat ia terjadi.  
+> Tapi tidak ada yang benar-benar hilang  
+> selama jejaknya masih ada.
+
+---
+
+## Ketika Dunia Tidak Melihat
+Ada masa ketika:
+- kamera berpaling
+- media diam
+- empati kelelahan
+
+Pada masa itu,
+kebenaran tidak mati—  
+ia hanya **tidak ditemani**.
+
+> Tidak terlihat bukan berarti tidak nyata.
+
+---
+
+## Saksi Bisa Hilang, Jejak Tidak
+Saksi bisa:
+- dibungkam
+- diintimidasi
+- dilupakan
+
+Tapi jejak:
+- tinggal di arsip
+- tertanam di data
+- bertahan dalam struktur pengetahuan
+
+> Kekuasaan takut pada ingatan yang rapi.
+
+---
+
+## Sejarah Tidak Ditulis oleh Yang Paling Keras
+Ia ditulis oleh:
+- catatan yang tersisa
+- bukti yang bisa ditelusuri
+- arsip yang tidak ikut lenyap
+
+Sering kali,
+yang bertahan bukan yang viral,
+melainkan yang **paling konsisten**.
+
+---
+
+## Dalam Konteks Palestina
+Banyak yang berkata:
+- “dunia sudah bosan”
+- “tidak ada yang peduli”
+- “suara kalian tenggelam”
+
+Namun sejarah bekerja berbeda:
+> Ia mencari bukti,
+> bukan simpati sesaat.
+
+Dan saat pertanyaan itu datang,
+jawabannya harus **sudah ada**.
+
+---
+
+## Kerja Sunyi sebagai Amanah
+Menyimpan arsip bukan tindakan heroik.
+Ia hanyalah:
+- memastikan kebohongan tidak absolut
+- memastikan penyangkalan tidak sempurna
+
+> Kadang, cukup satu dokumen
+> untuk meruntuhkan seribu klaim palsu.
+
+---
+
+## Hubungan dengan Anaconda Protocol
+*Anaconda Protocol* tidak berdiri
+untuk membuktikan siapa benar hari ini,
+melainkan untuk memastikan bahwa
+di masa depan tidak ada yang bisa berkata:
+
+> “Kami tidak tahu.”  
+> “Tidak ada bukti.”  
+> “Itu hanya opini.”
+
+---
+
+## Kesimpulan Singkat
+> Jika tidak ada saksi hari ini,  
+> biarlah sejarah yang bersaksi.
+>
+> Dan agar sejarah bisa bersaksi,
+> seseorang harus **menjaga catatan**.
+
+---
+
+
+
+---
 
 ## Penutup
-> Ada orang yang berjuang agar dunia berubah sekarang.  
-> Ada yang bekerja agar dunia **tidak lupa**.
->
-> Jika kelak kebenaran ditemukan,
-> cukup satu hal yang penting:
-> **ia masih ada.**
+ > Mungkin kerja ini tidak dikenang. Mungkin nama kita tidak tercatat. Tapi jika suatu hari kebenaran berdiri, itu cukup. Karena :
+  
+> Ada orang yang berjuang agar dunia berubah sekarang.  Ada yang bekerja agar dunia **tidak lupa**.  Jika kelak kebenaran ditemukan,  cukup satu hal yang penting:
+ 
+ 
+ > **ia masih ada.** Ia masih "hidup" dengan caranya.
 
 Black ; 22.15 WIB | 30 Januari 2026
