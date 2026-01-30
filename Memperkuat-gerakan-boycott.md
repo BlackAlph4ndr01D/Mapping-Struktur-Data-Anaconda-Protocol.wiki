@@ -102,13 +102,13 @@ Penjelasan itu:
 ## Kesimpulan Singkat
 > Boycott adalah **teriakan**.  *Anaconda Protocol* adalah **peta mesin**.
  
-> Teriakan bisa memudar.
-> Peta akan tetap dipakai.
+> Teriakan bisa meninggalkan jejak. Untuk  Peta akan terbentuk dari jejak, dan digunakan sebagai petunjuk arah
+
 
 ---
 
 ## Catatan Penting
-Ini **bukan pengganti boycott**. Ini **lapisan yang lebih dalam**:
+Ini **adalah sebagai penguatan gerakan boycott**. Ini **seperti pedang dan tameng**:
 
 - saat emosi reda
 - saat sorotan media pindah
@@ -119,6 +119,7 @@ Dokumentasi tetap bernapas.
 ---
 
 ## Penutup
-> Perlawanan yang paling ditakuti sistem
-> bukan yang paling keras,
-> tapi yang **paling sulit dihapus**.
+> Perlawanan yang paling ditakuti sistem adalah perlawanan yang saling menguatkan dan melengkapi satu sama lain , karena bentuk perlawanan ini adalah bentuk perlawananan yang **paling sulit dihapus**.
+
+>  
+> 
