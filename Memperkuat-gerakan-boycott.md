@@ -68,8 +68,8 @@ Disinilah fungsi **Anaconda Protocol:** sebagai booster untuk memperkuat  geraka
 - Satu repo bisa memicu banyak audit
 
 > Sejarah sering berubah
-> bukan oleh mayoritas,
-> tapi oleh **minoritas yang mencatat dengan rapi**.
+> karena teriakan lantang mayoritas, dan **minoritas yang mencatat dengan rapi**.
+> 
 
 ---
 
@@ -100,7 +100,7 @@ Penjelasan itu:
 ---
 
 ## Kesimpulan Singkat
-> Boycott adalah **teriakan**.  *Anaconda Protocol* adalah **peta mesin**.
+> Boycott adalah **teriakan** yang terus menggema .  *Anaconda Protocol* adalah **peta mesin** yang terbentuk dari gema teriakan tersebut.
  
 > Teriakan bisa meninggalkan jejak. Dan  Peta akan terbentuk dari jejak, dan digunakan sebagai petunjuk arah
 
