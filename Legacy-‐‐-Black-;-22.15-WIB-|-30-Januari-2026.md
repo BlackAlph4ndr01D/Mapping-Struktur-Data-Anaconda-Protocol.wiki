@@ -109,12 +109,6 @@ Namun ia memastikan:
 
 ---
 
-## Kesimpulan Singkat
-> Perlawanan tanpa saksi  
-> bukan kerja untuk hidup ini,
-> tapi untuk **mencegah kebohongan hidup selamanya**.
-
----
 # Jika Tak Ada Saksi Hari Ini,  
 ## Biarlah Sejarah yang Bersaksi
 
@@ -192,12 +186,8 @@ Ia hanyalah:
 
 ---
 
-## Hubungan dengan Anaconda Protocol
-*Anaconda Protocol* tidak berdiri
-untuk membuktikan siapa benar hari ini,
-melainkan untuk memastikan bahwa
-di masa depan tidak ada yang bisa berkata:
-
+## *[Anaconda Protocol](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL)* tidak berdiri untuk membuktikan siapa benar hari ini, melainkan untuk memastikan bahwa di masa depan tidak ada yang bisa berkata:
+ 
 > “Kami tidak tahu.”  
 > “Tidak ada bukti.”  
 > “Itu hanya opini.”
@@ -205,19 +195,12 @@ di masa depan tidak ada yang bisa berkata:
 ---
 
 ## Kesimpulan Singkat
-> Jika tidak ada saksi hari ini,  
-> biarlah sejarah yang bersaksi.
->
-> Dan agar sejarah bisa bersaksi,
-> seseorang harus **menjaga catatan**.
-
----
-
+> Jika tidak ada saksi hari ini,  biarlah sejarah yang bersaksi. Perlawanan tanpa saksi  bukan kerja untuk hidup ini,  seseorang harus **menjaga catatan**,  untuk **mencegah kebohongan hidup selamanya**.
+ 
 
 
 ---
-
-## Penutup
+ ## Penutup
  > Mungkin kerja ini tidak dikenang. Mungkin nama kita tidak tercatat. Tapi jika suatu hari kebenaran berdiri, itu cukup. Karena :
   
 > Ada orang yang berjuang agar dunia berubah sekarang.  Ada yang bekerja agar dunia **tidak lupa**.  Jika kelak kebenaran ditemukan,  cukup satu hal yang penting:
