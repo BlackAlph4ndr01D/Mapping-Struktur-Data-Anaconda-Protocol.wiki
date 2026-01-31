@@ -24,7 +24,7 @@ Tetapi juga:
 - daftar pantauan otomatis
       
 
-Pembebasan Aqsa tidak mungkin terjadi, jika arsitektur kontrol digitalnya dibiarkan utuh.
+### Pembebasan Aqsa tidak mungkin terjadi, jika arsitektur kontrol digitalnya dibiarkan utuh.
  ---
 
 ## 2)  Militer AI sebagai Alat Pengendali Ruang Suci,   Mengubah Penjajahan Menjadi Sistem Otomatis
@@ -48,7 +48,7 @@ Masalahnya:
 Artinya: Ketika hak beribadah dinilai sebagai variabel risiko (algoritma menentukan akses ibadah ) , kehadiran jamaah bisa dianggap pattern of threat, kebebasan beragama menjadi variabel teknis.
 
  
-Ini bukan konflik teologis.Ini penjajahan berbasis sistem keputusan otomatis.
+### Ini bukan konflik teologis.Ini penjajahan berbasis sistem keputusan otomatis.
 ---
 
 ## 3) Mengapa Pembebasan Masjidil Aqsa,  tidak   hanya bisa dilakukan secara Fisik. Tapi juga dilakukan dengan membongkar sistem penjajahan digital. Karena, tanpa membongkar sistem digital:
@@ -69,7 +69,7 @@ Secara struktural:
 - Tepi Barat & Al-Aqsa → implementasi kontrol jangka panjang
 
 
-## Ruang suci tidak bisa bebas, jika data jamaah masih dikuasai oleh penjajah. Jika dunia menerima: AI boleh menentukan hidup-mati di Gaza, maka: AI juga “wajar” menentukan siapa boleh masuk Aqsa
+### Ruang suci tidak bisa bebas, jika data jamaah masih dikuasai oleh penjajah. Jika dunia menerima: AI boleh menentukan hidup-mati di Gaza, maka: AI juga “wajar” menentukan siapa boleh masuk Aqsa
 >> Normalisasi di Gaza → legitimasi di Al-Quds. 
  
 ---
@@ -99,7 +99,7 @@ Ini penting untuk:
 - tekanan internasional
 - perlindungan jangka panjang
 
-> Tanpa arsip, pelanggaran terlihat “insidental”.  Dengan arsip, ia terlihat **terencana**.
+### Tanpa arsip, pelanggaran terlihat “insidental”.  Dengan arsip, ia terlihat **terencana**.
    
  ---
 
@@ -122,7 +122,7 @@ Di Sini Peran Arsip & Global AI Safety, Dilakukan dengan cara :
 - memetakan loop eskalasi
 - menunjukkan kegagalan dan bias AI
 
- # Aqsa adalah garis batas—bukan hanya lokal, ketika Dunia lebih cepat bereaksi pada kejahatan struktural, daripada seruan moral semata. 
+### Aqsa adalah garis batas—bukan hanya lokal, ketika Dunia lebih cepat bereaksi pada kejahatan struktural, daripada seruan moral semata. 
   ---
 
 ## 6) [Anaconda Protocol](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/ANACONDA-PROTOCOL) & Al-Aqsa dalam Konteks pembebasan Masjidil Aqsa, dalam kerangka *Anaconda Protocol* menjelaskan:
