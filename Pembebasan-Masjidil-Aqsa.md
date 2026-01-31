@@ -158,7 +158,7 @@ Bukan karena Aqsa “isu teknologi”,tetapi karena
 ---
 
 ## Penutup
-> Melindungi Aqsa berarti  melindungi manusia dari ,  penguasaan yang tak terlihat.  Dan perjuangan itu dimulai  dengan memahami sistem, > bukan hanya melawan gejalanya.
+ Melindungi Aqsa berarti  melindungi manusia dari ,  penguasaan yang tak terlihat.  Dan perjuangan itu dimulai  dengan memahami sistem, > bukan hanya melawan gejalanya.
  
   
 
