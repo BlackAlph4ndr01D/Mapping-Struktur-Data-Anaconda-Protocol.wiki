@@ -164,3 +164,4 @@ Bukan karena Aqsa “isu teknologi”,tetapi karena
 
 
 
+<img width="1024" height="1536" alt="ChatGPT Image 31 Jan 2026, 09 11 02" src="https://github.com/user-attachments/assets/572c1ee9-ba6f-4ddc-a861-518ab5fc0734" />
