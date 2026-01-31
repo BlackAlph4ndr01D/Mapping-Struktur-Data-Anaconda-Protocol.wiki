@@ -74,7 +74,7 @@ Secara struktural:
  
 ---
 
-## 4) Pembebasan Aqsa tidak hanya dilakukan dengan pemmebasan secara fisik,  tetapi dilakukan dengan  Meruntuhkan Legitimasi Sistem militer AI zionis israel
+## 4) Pembebasan Aqsa tidak hanya dilakukan dengan pembebasan secara fisik,  tetapi dilakukan dengan  Meruntuhkan Legitimasi Sistem militer AI zionis israel
 
  Pembebasan membutuhkan:
 - kekuatan massa
