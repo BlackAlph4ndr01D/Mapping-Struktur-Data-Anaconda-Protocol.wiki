@@ -170,3 +170,4 @@ Ini adalah:
 
 Dan itu pun sudah sangat berharga.
 
+Baca juga 👉 # [[Dari Arsip ke Keadilan]]
